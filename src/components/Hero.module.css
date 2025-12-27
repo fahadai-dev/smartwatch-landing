@@ -1,0 +1,5 @@
+.hero { display: flex; align-items: center;justify-content: space-between; padding: 80px 8%; min-height: 70vh; background: #000; color: white; }
+.content { flex: 1; }
+.content h1 { font-size: 55px; margin-bottom: 20px; }
+.img { width: 100%; max-width: 450px; border-radius: 20px; box-shadow: 0 0 30px rgba(0,123,255,0.3); }
+.btn { padding: 15px 30px; background: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }

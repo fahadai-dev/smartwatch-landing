@@ -1,0 +1,9 @@
+.footer { padding: 60px 8% 20px; background: #050505; border-top: 1px solid #111; color: white; }
+.top { display: flex; justify-content: space-between; margin-bottom: 40px; }
+.logo { color: #007bff; margin-bottom: 10px; }
+.brand p { color: #777; max-width: 250px; }
+.links h4 { margin-bottom: 20px; color: #fff; }
+.links ul { list-style: none; padding: 0; }
+.links li { margin-bottom: 10px; color: #777; cursor: pointer; }
+.links li:hover { color: #007bff; }
+.bottom { text-align: center; border-top: 1px solid #111; padding-top: 20px; color: #555; font-size: 14px; }

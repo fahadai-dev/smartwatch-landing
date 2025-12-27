@@ -1,0 +1,13 @@
+.detailSection { padding: 80px 8%; background: #000; color: white; }
+.container { display: flex; align-items: center; gap: 50px; }
+.specBox { flex: 1; }
+.specBox h2 { font-size: 40px; margin-bottom: 20px; }
+.specList { list-style: none; padding: 0; }
+.specList li { padding: 15px 0; border-bottom: 1px solid #222; font-size: 18px; color: #ccc; }
+.specList li strong { color: #fff; margin-right: 10px; }
+.imageBox { flex: 1; }
+.detailImg { width: 100%; border-radius: 20px; filter: grayscale(50%); }
+
+@media (max-width: 768px) {
+  .container { flex-direction: column; }
+}
